@@ -1,4 +1,4 @@
-# Awesome Free Online Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
+<img width="1366" height="768" alt="image" src="https://github.com/user-attachments/assets/d523fd6b-6b22-437d-b264-1f8d091c3121" /># Awesome Free Online Tools [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
 
 > A curated list of the best free online tools that work directly in your browser — no signup, no installation required.
 
@@ -46,7 +46,7 @@
 - [Squoosh](https://squoosh.app) - Image compression by Google.
 
 ## PDF Tools
-
+- [Convrts](https://convrts.cc) - Free file converter for images, PDF, Word, Excel and PowerPoint. No sign-up, no watermark.
 - [ThePDF](https://the-pdf.com) - 55+ PDF tools: merge, split, compress, convert, edit.
 - [iLovePDF](https://www.ilovepdf.com) - PDF tools collection.
 - [SmallPDF](https://smallpdf.com) - PDF tools and converter.
